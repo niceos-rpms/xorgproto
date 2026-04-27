@@ -1,0 +1,118 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://xorg.freedesktop.org"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "name": "xorgproto",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "xorgproto"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "2024.1-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "996e72da5dc20300a4420a065bec797f0a47f8dd155ad7f07260df318de99e1c"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "ed4d32a35660e5644fd9f1794b29a82d5c770473ebb32b7d027df0a21dfa863c"
+        }
+      ],
+      "purl": "pkg:rpm/xorgproto@2024.1-1",
+      "type": "library",
+      "version": "2024.1-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "372225fd40815b8423547f5d890c5debc72e88b91088fbfb13158c20495ccb59"
+        }
+      ],
+      "name": "xorgproto-2024.1.tar.xz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://xorg.freedesktop.org/archive/individual/proto/xorgproto-2024.1.tar.xz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "xorgproto-2024.1.tar.xz"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://xorg.freedesktop.org"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "name": "xorgproto",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "xorgproto"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "2024.1-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "996e72da5dc20300a4420a065bec797f0a47f8dd155ad7f07260df318de99e1c"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "ed4d32a35660e5644fd9f1794b29a82d5c770473ebb32b7d027df0a21dfa863c"
+        }
+      ],
+      "purl": "pkg:rpm/xorgproto@2024.1-1",
+      "type": "library",
+      "version": "2024.1-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}

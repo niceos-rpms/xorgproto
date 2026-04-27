@@ -1,0 +1,63 @@
+{
+  "actions": [],
+  "diff": {
+    "package": "xorgproto",
+    "package_fields": {
+      "epoch": {
+        "changed": false,
+        "new": null,
+        "old": null
+      },
+      "evr": {
+        "changed": false,
+        "new": "2024.1-1",
+        "old": "2024.1-1"
+      },
+      "name": {
+        "changed": false,
+        "new": "xorgproto",
+        "old": "xorgproto"
+      },
+      "release": {
+        "changed": false,
+        "new": "1",
+        "old": "1"
+      },
+      "version": {
+        "changed": false,
+        "new": "2024.1",
+        "old": "2024.1"
+      }
+    },
+    "sources": {
+      "added": [],
+      "changed_same_name": [],
+      "kind_or_index_changed": [],
+      "new_total": 1,
+      "old_total": 1,
+      "removed": [],
+      "unchanged": [
+        "xorgproto-2024.1.tar.xz"
+      ]
+    },
+    "spec": {
+      "changed_vs_dst": false,
+      "changed_vs_lock": false,
+      "dst_sha256": "996e72da5dc20300a4420a065bec797f0a47f8dd155ad7f07260df318de99e1c",
+      "exists_in_core": true,
+      "new_sha256": "996e72da5dc20300a4420a065bec797f0a47f8dd155ad7f07260df318de99e1c",
+      "old_lock_sha256": "996e72da5dc20300a4420a065bec797f0a47f8dd155ad7f07260df318de99e1c"
+    },
+    "spec_file": "xorgproto.spec",
+    "status": "existing"
+  },
+  "dry_run": false,
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "mode": "update",
+  "package": "xorgproto",
+  "run_id": "20260427T175349Z"
+}

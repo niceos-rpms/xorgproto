@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 1,
+    "total": 1
+  },
+  "items": [
+    {
+      "dst_name": "xorgproto-2024.1.tar.xz",
+      "gost12": "df7fe385170be9f5e5b979495e04586283e228d1136d1834b5683a04d1e58569",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "xorgproto-2024.1.tar.xz",
+      "remote_url": "https://xorg.freedesktop.org/archive/individual/proto/xorgproto-2024.1.tar.xz",
+      "sha256": "372225fd40815b8423547f5d890c5debc72e88b91088fbfb13158c20495ccb59",
+      "size": 760500,
+      "token": "https://xorg.freedesktop.org/archive/individual/proto/xorgproto-2024.1.tar.xz",
+      "wanted": "xorgproto-2024.1.tar.xz"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "xorgproto",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "2024.1-1",
+    "name": "xorgproto",
+    "release": "1",
+    "version": "2024.1"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "xorgproto.spec",
+    "gost12": "c4f069310f1e2758af5f423eef09e4d6ee4beee3562deffdf65c45903e7355ac",
+    "preprocessed_sha256": "03ee7dbce01e0aba1c75a9c8da97b8f150ffc0c7423daba2dc960c99edb79e9b",
+    "sha256": "996e72da5dc20300a4420a065bec797f0a47f8dd155ad7f07260df318de99e1c"
+  }
+}

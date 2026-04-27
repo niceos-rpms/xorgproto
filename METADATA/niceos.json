@@ -1,0 +1,103 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:xorgproto:xorgproto:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "meson",
+      "ninja-build",
+      "util-macros"
+    ],
+    "Provides": [
+      "proto",
+      "xorg-x11-proto-devel"
+    ],
+    "Requires": [
+      "util-macros"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/xorgproto@2024.1-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "ed4d32a35660e5644fd9f1794b29a82d5c770473ebb32b7d027df0a21dfa863c",
+  "metadata_format": 2,
+  "package_dir": "xorgproto",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/xorgproto.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "xorgproto-2024.1.tar.xz",
+        "gost12": "df7fe385170be9f5e5b979495e04586283e228d1136d1834b5683a04d1e58569",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "xorgproto-2024.1.tar.xz",
+        "remote_url": "https://xorg.freedesktop.org/archive/individual/proto/xorgproto-2024.1.tar.xz",
+        "sha256": "372225fd40815b8423547f5d890c5debc72e88b91088fbfb13158c20495ccb59",
+        "size": 760500,
+        "token": "https://xorg.freedesktop.org/archive/individual/proto/xorgproto-2024.1.tar.xz",
+        "wanted": "xorgproto-2024.1.tar.xz"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "2024.1-1",
+    "gost12": "c4f069310f1e2758af5f423eef09e4d6ee4beee3562deffdf65c45903e7355ac",
+    "license": "MIT",
+    "name_tag": "xorgproto",
+    "preprocessed_sha256": "03ee7dbce01e0aba1c75a9c8da97b8f150ffc0c7423daba2dc960c99edb79e9b",
+    "release": "1",
+    "sha256": "996e72da5dc20300a4420a065bec797f0a47f8dd155ad7f07260df318de99e1c",
+    "summary": "Protocols and header files for the X Window System",
+    "url": "https://xorg.freedesktop.org",
+    "version": "2024.1"
+  },
+  "upstream_hints": {
+    "github": [],
+    "gitlab": [],
+    "hosts": [
+      "xorg.freedesktop.org"
+    ]
+  }
+}
